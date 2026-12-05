@@ -9,3 +9,11 @@ wheels/
 # Virtual environments
 .venv
 datasets/
+
+# Lab 4 transient training artifacts
+tmp_bert/
+tmp_probe/
+
+# Local notebook generator (not for repo)
+lab4/_build_nb.py
+lab4/_probe.py
